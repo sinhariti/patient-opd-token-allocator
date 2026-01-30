@@ -22,12 +22,12 @@ A production-ready hospital Outpatient Department (OPD) token allocation engine 
 └────────┬────────┘
          │ REST API
 ┌────────▼─────────────────────────────────────┐
-│           FastAPI Application                 │
-│  ┌──────────┐  ┌──────────┐  ┌──────────┐   │
-│  │ Allocation│  │ Waitlist │  │Emergency │   │
-│  │  Service  │  │ Service  │  │ Service  │   │
-│  └──────────┘  └──────────┘  └──────────┘   │
-└────────┬────────────────────┬─────────────────┘
+│          FastAPI Application                 │
+│  ┌──────────┐  ┌──────────┐  ┌──────────┐    │
+│  │Allocation│  │ Waitlist │  │Emergency │    │
+│  │ Service  │  │ Service  │  │ Service  │    │
+│  └──────────┘  └──────────┘  └──────────┘    │
+└────────┬────────────────────┬────────────────┘
          │                    │
 ┌────────▼────────┐   ┌───────▼──────────┐
 │   PostgreSQL    │   │  Redis Cache     │
@@ -35,8 +35,8 @@ A production-ready hospital Outpatient Department (OPD) token allocation engine 
 └─────────────────┘   └──────────────────┘
                               │ Tasks
                       ┌───────▼──────────┐
-                      │   APScheduler     │
-                      │  (no-show/queue)  │
+                      │  APScheduler     │
+                      │ (no-show/queue)  │
                       └──────────────────┘
 ```
 
